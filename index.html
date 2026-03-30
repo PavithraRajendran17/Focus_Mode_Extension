@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Mode App | Secure Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="authOverlay" class="overlay">
+        <div class="auth-card">
+            <h2 id="authTitle">Secure Access 🛡️</h2>
+            <p class="subtitle" id="authSubtitle">Verify your details to start focusing.</p>
+            
+            <div class="input-group">
+                <input type="text" id="regName" placeholder="Full Name" style="display:none;">
+                <input type="email" id="authEmail" placeholder="Email Address">
+                <input type="password" id="authPass" placeholder="Password">
+                <button id="authBtn">Login</button>
+            </div>
+            
+            <p class="toggle-text">
+                <span id="toggleMsg">New User?</span> 
+                <span class="link" id="toggleLink" onclick="toggleAuth()">Sign Up</span>
+            </p>
+        </div>
+    </div>
+
+    <div class="container" id="mainApp" style="display:none;">
+        <div class="app-card">
+            <h1>🚀 Focus Mode</h1>
+            <p class="subtitle">Stay away from distractions!</p>
+            
+            <div class="input-group">
+                <div class="focus-row">
+                    <input type="text" id="siteInput" placeholder="Website (e.g. YouTube)">
+                    <input type="number" id="timerInput" placeholder="Mins">
+                </div>
+                <button id="focusBtn">Focus!</button>
+            </div>
+
+            <div id="statusBox" class="status-bar">
+                Status: <span id="focusStatus">Idle 😴</span>
+            </div>
+
+            <div id="siteList" class="site-list">
+                </div>
+        </div>
+    </div>
+    
+    <div id="customAlert" class="toast" style="display: none;">
+    <span id="alertMsg"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
